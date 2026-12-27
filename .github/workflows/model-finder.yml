@@ -27,3 +27,11 @@ jobs:
           git add assets
           [ -f credits.txt ] && git add credits.txt
           git diff --cached --quiet || (git commit -m "Model finder: ${{ inputs.mode }}" && git push)
+      - name: Pack all models into one zip
+        if: inputs.mode == 'download'
+        uses: actions/upload-artifact@v4
+        with:
+          name: all-models
+          path: |
+            assets/models/
+            credits.txt
