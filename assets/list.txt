@@ -1,0 +1,6 @@
+# name | search words | add "animated" if it must move
+polar_bear | polar bear | animated
+snow_rocks | snow rock
+cabin | snowy wooden cabin
+snowmobile | snowmobile
+flare_gun | flare gun
