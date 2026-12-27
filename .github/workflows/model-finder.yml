@@ -1,0 +1,29 @@
+name: Model finder
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "find = show choices, download = fetch ticked ones"
+        type: choice
+        options: [find, download]
+        default: find
+permissions:
+  contents: write
+  issues: write
+concurrency: model-finder
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/finder.py ${{ inputs.mode }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SKETCHFAB_TOKEN: ${{ secrets.SKETCHFAB_TOKEN }}
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          [ -f credits.txt ] && git add credits.txt
+          git diff --cached --quiet || (git commit -m "Model finder: ${{ inputs.mode }}" && git push)
