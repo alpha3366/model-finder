@@ -1,6 +1,6 @@
 # name | search words | add "animated" if it must move
-polar_bear | polar bear | animated
-snow_rocks | snow rock
-cabin | snowy wooden cabin
-snowmobile | snowmobile
-flare_gun | flare gun
+man_winter | man winter jacket | animated
+pickup_truck | pickup truck with interior
+cabin_interior | wooden cabin interior
+snowmobile_real | realistic snowmobile
+air_horn | air horn
