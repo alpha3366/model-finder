@@ -1,0 +1,10 @@
+
+polar_bear.glb | "Polar Bear" by kenchoo | https://sketchfab.com/3d-models/polar-bear-deeb7f4add9f4c36abaacdb73ce3e553 | CC Attribution
+
+snow_rocks.glb | "Cephalopod: Gunnarites sp. (PRI 61543) - Mold" by DigitalAtlasOfAncientLife | https://sketchfab.com/3d-models/cephalopod-gunnarites-sp-pri-61543-mold-dc28706b4aeb42da87e3c136a646206e | CC0 Public Domain
+
+cabin.glb | "Snowy North American Chalet Cabin – Low Poly" by artel_3D_studio | https://sketchfab.com/3d-models/snowy-north-american-chalet-cabin-low-poly-44ed4093f2904361898b9cbc3dcc1aa9 | CC Attribution
+
+snowmobile.glb | "HCR2 Snowmobile" by oakar258 | https://sketchfab.com/3d-models/hcr2-snowmobile-b401b7ee6127461bb338ec1ab2c6e9c9 | CC Attribution
+
+flare_gun.glb | "Flare Gun" by MaX3Dd | https://sketchfab.com/3d-models/flare-gun-4f28eb03688b4e78b4dd4947d66551b3 | CC Attribution
