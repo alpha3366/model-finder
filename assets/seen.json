@@ -23,5 +23,26 @@
   "ca3695b7ecaf4e35a8b3f2e1ffb84c2c",
   "6b92ab60292e4c69b59dca3f7102ce94",
   "4f28eb03688b4e78b4dd4947d66551b3"
+ ],
+ "man_winter": [
+  "148bfb493e3047b9a593695688ed10ce"
+ ],
+ "pickup_truck": [
+  "23708528454e43b58e02d78fd427c240",
+  "d52c6ed3b0ee4d9eb562f875b3c448a4",
+  "2a3afc6780614a819fb575fee959b3ab"
+ ],
+ "cabin_interior": [
+  "2f109ba713fe455b959e4d79676b5c2d",
+  "7290c22a76a5478998021eaa05e0ab31",
+  "07363bec96644674baa5877b63268e50"
+ ],
+ "snowmobile_real": [
+  "550da710f41f40e180066c58c2e7e5a7"
+ ],
+ "air_horn": [
+  "cb3bff029863411b8cd13b5eda05632d",
+  "1487d9fd6f0340669c8bd7116c731fea",
+  "cc19e9b5cfe0411da47d178d47fd4602"
  ]
 }
