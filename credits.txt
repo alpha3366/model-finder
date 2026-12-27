@@ -8,3 +8,13 @@ cabin.glb | "Snowy North American Chalet Cabin – Low Poly" by artel_3D_studio 
 snowmobile.glb | "HCR2 Snowmobile" by oakar258 | https://sketchfab.com/3d-models/hcr2-snowmobile-b401b7ee6127461bb338ec1ab2c6e9c9 | CC Attribution
 
 flare_gun.glb | "Flare Gun" by MaX3Dd | https://sketchfab.com/3d-models/flare-gun-4f28eb03688b4e78b4dd4947d66551b3 | CC Attribution
+
+man_winter.glb | "Creepy Village Man - Horror Character" by atomizr | https://sketchfab.com/3d-models/creepy-village-man-horror-character-148bfb493e3047b9a593695688ed10ce | CC Attribution
+
+pickup_truck.glb | "An old pickup truck" by creosine | https://sketchfab.com/3d-models/an-old-pickup-truck-d52c6ed3b0ee4d9eb562f875b3c448a4 | CC Attribution
+
+cabin_interior.glb | "Log Cabin" by Luissantos2 | https://sketchfab.com/3d-models/log-cabin-07363bec96644674baa5877b63268e50 | CC Attribution
+
+snowmobile_real.glb | "Quadbike rider" by jungle_jim | https://sketchfab.com/3d-models/quadbike-rider-550da710f41f40e180066c58c2e7e5a7 | CC Attribution
+
+air_horn.glb | "Air Horn (Item) - Dandy's World" by -Colts | https://sketchfab.com/3d-models/air-horn-item-dandys-world-cc19e9b5cfe0411da47d178d47fd4602 | CC Attribution
